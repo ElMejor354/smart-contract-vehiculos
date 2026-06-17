@@ -1,0 +1,13 @@
+{
+  "name": "smart-contract-vehiculos",
+  "version": "1.0.0",
+  "description": "Smart contract de certificado de originalidad vehicular con Hardhat",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0"
+  }
+}
